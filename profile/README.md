@@ -14,7 +14,7 @@ I'm building a launch pad where ideas turn into live projects fast, and mostly o
 
 ## ⚡ How it flows
 
-idea → issue → agent builds on a branch → preview → I review → merge → live`
+`idea → issue → agent builds on a branch → preview → I review → merge → live`
 
 - **GitHub is the brain.** Code, docs, tasks and decisions all live here.
 - **Vercel is the launcher.** Every push gets a preview. Merge to `main` and it's live.
