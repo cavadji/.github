@@ -29,3 +29,28 @@ I'm building a launch pad where ideas turn into live projects fast, and mostly o
 ---
 
 *Built from a phone, in Amsterdam. 🌍*
+
+
+
+## ⚡ Try it yourself
+
+> 🚧 **Coming soon.** The starter kit is being polished. Star the repo to get notified.
+
+Launch the whole setup in your browser, no install and no server needed:
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/cavadji/infra-starter)
+
+**In 3 steps**
+1. Click the button above (you need a free GitHub account).
+2. Wait about a minute while your workspace builds.
+3. Type `claude` in the terminal and tell it what to build.
+
+**What you get**
+- A ready workspace with Docker, Git and Claude Code installed.
+- The same setup I run: preview and production branches, guardrails against risky commands, and a live status page.
+- A guide to moving it onto your own server when you're ready.
+
+**Good to know**
+- Codespaces runs on GitHub and uses your own free monthly hours. Check GitHub's current limits.
+- You bring your own Claude account. Nothing of mine is shared with you, and no secrets are stored in the repo.
+- Want it on your own server instead? Follow `docs/own-server.md`.
