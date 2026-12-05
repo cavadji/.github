@@ -1,0 +1,46 @@
+name: Bug report
+description: Something is broken
+title: "[bug] "
+labels: ["type:bug", "status:ready"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is broken
+      description: What happens, and what should happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: Who or what is affected.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: A checklist. Include how to check the fix.
+      value: |
+        - [ ] Fixed
+        - [ ] Checked on a phone
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who
+      description: Who acts. Also set the matching for:<role> label.
+      options:
+        - for:claude-code
+        - for:nea
+        - for:ionel
+        - for:do
+        - for:diri
+        - for:me
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "No secrets, IPs, server names or personal data in issues."

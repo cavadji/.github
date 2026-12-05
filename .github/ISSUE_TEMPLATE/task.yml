@@ -1,0 +1,46 @@
+name: Task
+description: One task with a done-checklist
+title: "[task] "
+labels: ["type:task", "status:ready"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: What needs to be done. Short and plain.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: Why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: A checklist. The task is done when every box is checked.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who
+      description: Who acts. Also set the matching for:<role> label.
+      options:
+        - for:claude-code
+        - for:nea
+        - for:ionel
+        - for:do
+        - for:diri
+        - for:me
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "No secrets, IPs, server names or personal data in issues. If this touches DNS, money, data deletion, SSH or firewall, add `risk:needs-approval`."
